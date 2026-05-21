@@ -1,0 +1,249 @@
+```html id="r0wz0m"
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Air Putih, Hidup Sehat</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg, #ffd6e7, #e5e5e5, #ffffff);
+    color:#333;
+    line-height:1.8;
+}
+
+/* MENU */
+nav{
+    position:sticky;
+    top:0;
+    background:linear-gradient(to right,#ff9ecb,#d9d9d9,#ffffff);
+    padding:15px;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#444;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ff4f9a;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:42px;
+    color:#ff4f9a;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#666;
+    font-size:18px;
+}
+
+/* CONTENT */
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+section{
+    background:rgba(255,255,255,0.8);
+    backdrop-filter:blur(5px);
+    margin-bottom:25px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2{
+    color:#ff4f9a;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#777;
+    margin-top:15px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+/* FOOTER */
+footer{
+    background:linear-gradient(to right,#ff9ecb,#d9d9d9,#ffffff);
+    color:#444;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav>
+<ul>
+<li><a href="#pengertian">Pengertian</a></li>
+<li><a href="#pentingnya">Pentingnya</a></li>
+<li><a href="#manfaat">Manfaat</a></li>
+<li><a href="#dampak">Dampak</a></li>
+<li><a href="#tips">Tips</a></li>
+<li><a href="#kesimpulan">Kesimpulan</a></li>
+</ul>
+</nav>
+
+<!-- HEADER -->
+<header>
+<h1>💧 Air Putih, Hidup Sehat</h1>
+<p>Membiasakan Minum Air Putih untuk Tubuh yang Lebih Sehat</p>
+</header>
+
+<!-- CONTENT -->
+<div class="container">
+
+<section id="pengertian">
+<h2>Pengertian Air Putih</h2>
+
+<p>
+Air putih merupakan salah satu kebutuhan paling penting bagi kehidupan manusia. Tubuh manusia sebagian besar terdiri dari air, sehingga tubuh memerlukan asupan air yang cukup setiap hari. Air putih tidak mengandung gula, pewarna, maupun bahan tambahan lainnya sehingga sangat baik untuk kesehatan tubuh.
+</p>
+
+<p>
+Setiap hari tubuh kehilangan cairan melalui keringat, urine, dan aktivitas lainnya. Oleh karena itu, cairan tubuh harus diganti dengan cara minum air putih secara cukup agar tubuh tetap sehat dan berfungsi dengan baik.
+</p>
+</section>
+
+<section id="pentingnya">
+<h2>Pentingnya Air Putih bagi Tubuh</h2>
+
+<p>
+Air putih memiliki peran yang sangat penting dalam menjaga kesehatan tubuh. Hampir semua organ tubuh membutuhkan air untuk bekerja dengan baik. Jika tubuh kekurangan air, maka aktivitas sehari-hari dapat terganggu karena tubuh menjadi lemas dan kurang fokus.
+</p>
+
+<p>
+Minum air putih yang cukup juga membantu menjaga keseimbangan cairan dalam tubuh. Karena itu, kita dianjurkan untuk membiasakan diri minum air putih setiap hari.
+</p>
+</section>
+
+<section id="manfaat">
+<h2>Manfaat Air Putih bagi Kesehatan</h2>
+
+<h3>1. Menjaga Tubuh Tetap Terhidrasi</h3>
+<p>
+Air putih membantu mengganti cairan tubuh yang hilang sehingga tubuh tidak mengalami dehidrasi.
+</p>
+
+<h3>2. Membantu Kerja Organ Tubuh</h3>
+<p>
+Organ-organ tubuh seperti ginjal, jantung, otak, dan paru-paru membutuhkan air agar dapat bekerja secara maksimal.
+</p>
+
+<h3>3. Melancarkan Sistem Pencernaan</h3>
+<p>
+Minum air putih yang cukup dapat membantu proses pencernaan makanan dan mencegah sembelit.
+</p>
+
+<h3>4. Menjaga Suhu Tubuh</h3>
+<p>
+Air putih membantu menjaga suhu tubuh agar tetap stabil dan normal.
+</p>
+
+<h3>5. Membantu Mengeluarkan Racun</h3>
+<p>
+Air putih membantu ginjal membuang zat-zat sisa dan racun dari dalam tubuh.
+</p>
+
+<h3>6. Menjaga Kesehatan Kulit</h3>
+<p>
+Kulit yang cukup cairan akan terlihat lebih sehat dan segar.
+</p>
+
+<h3>7. Meningkatkan Konsentrasi</h3>
+<p>
+Jika tubuh kekurangan air, seseorang bisa sulit fokus dan mudah mengantuk.
+</p>
+</section>
+
+<section id="dampak">
+<h2>Dampak Kurang Minum Air Putih</h2>
+
+<ul>
+<li>Dehidrasi</li>
+<li>Tubuh mudah lelah</li>
+<li>Sakit kepala</li>
+<li>Sulit berkonsentrasi</li>
+<li>Bibir dan kulit menjadi kering</li>
+<li>Gangguan pencernaan</li>
+<li>Risiko gangguan ginjal</li>
+</ul>
+
+<p>
+Jika kekurangan cairan terjadi terus-menerus, kesehatan tubuh dapat terganggu dan aktivitas sehari-hari menjadi tidak nyaman.
+</p>
+</section>
+
+<section id="tips">
+<h2>Tips Membiasakan Minum Air Putih</h2>
+
+<ul>
+<li>Minum air putih setelah bangun tidur</li>
+<li>Membawa botol minum saat bepergian</li>
+<li>Minum sebelum merasa haus</li>
+<li>Mengurangi minuman manis dan bersoda</li>
+<li>Minum minimal 8 gelas setiap hari</li>
+<li>Meminum air putih setelah berolahraga</li>
+</ul>
+</section>
+
+<section id="kesimpulan">
+<h2>Kesimpulan</h2>
+
+<p>
+Air putih sangat penting bagi kesehatan dan kehidupan manusia. Dengan minum air putih yang cukup setiap hari, tubuh akan tetap sehat, segar, dan berenergi.
+</p>
+
+<p>
+Selain itu, air putih juga membantu organ tubuh bekerja dengan baik dan mencegah berbagai penyakit. Oleh karena itu, kita harus membiasakan hidup sehat dengan rutin minum air putih setiap hari.
+</p>
+</section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 | Air Putih, Hidup Sehat</p>
+</footer>
+
+</body>
+</html>
+```
